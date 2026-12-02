@@ -1,0 +1,17 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+C1,U1,01001,sao paulo,SP
+C2,U2,20031,rio de janeiro,RJ
+C3,U3,01001,sao paulo,SP
+C4,U4,20031,rio de janeiro,RJ
+C5,U5,01001,sao paulo,SP
+C6,U6,20031,rio de janeiro,RJ
+C7,U7,01001,sao paulo,SP
+C8,U8,20031,rio de janeiro,RJ
+C9,,01001,sao paulo,SP
+C10,U10,01001,sao paulo,SP
+C11,U11,20031,rio de janeiro,RJ
+C12,U12,01001,sao paulo,SP
+C13,U13,20031,rio de janeiro,RJ
+C14,U14,01001,sao paulo,SP
+C15,U15,20031,rio de janeiro,RJ
+C16,U1,01001,sao paulo,SP

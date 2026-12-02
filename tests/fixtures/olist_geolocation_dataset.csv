@@ -1,0 +1,9 @@
+geolocation_zip_code_prefix,geolocation_lat,geolocation_lng,geolocation_city,geolocation_state
+01001,-23.5500,-46.6330,sao paulo,SP
+01001,-23.5510,-46.6340,sao paulo,SP
+01001,-23.5520,-46.6350,sao paulo,SP
+1001,-23.5530,-46.6360,sao paulo,SP
+20031,-22.9100,-43.1760,rio de janeiro,RJ
+20031,-22.9110,-43.1770,rio de janeiro,RJ
+99999,0.0000,0.0000,nowhere,XX
+99998,40.7128,-74.0060,new york,NY
